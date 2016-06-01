@@ -1,6 +1,3 @@
-# List of Constituent Tags
-
-
 ### Clause / Sentence Level
 
 **S** - simple declarative clause, i.e. one that is not introduced by a (possible empty) subordinating conjunction or a wh-word and that does not exhibit subject-verb inversion.<br />
